@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para a Zoiuda ✨💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Tela de Entrada -->
+  <div id="tela-entrada" class="tela-entrada">
+    <div class="envelope-card">
+      <div class="icone-flutuante">💌</div>
+      <h1>Tenho uma surpresa pra você, <span>Zoiuda</span></h1>
+      <p>Preparei esse cantinho especial pra te lembrar o quanto você é incrível, forte e importante.</p>
+      <button id="btn-abrir-surpresa" class="btn-principal" type="button" onclick="abrirSurpresa()">
+        Abrir minha surpresa ✨
+      </button>
+    </div>
+  </div>
+
+  <div id="conteudo-principal" class="conteudo-oculto">
+    <nav class="barra-topo">
+      <span class="logo-zoiuda">💖 Cantinho da Zoiuda</span>
+      <div class="acoes-topo">
+        <button id="btn-musica" class="btn-secundario" type="button" onclick="alternarMusica()">🎵 Melodia suave</button>
+        <button id="btn-carinho" class="btn-principal" type="button" onclick="soltarChuvaCarinho(24)">Chuva de carinho ✨</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <span class="badge">Mulher forte • Brilho único • Sonhadora</span>
+      <h1>Para a mulher mais especial: <span>Zoiuda</span> 💖</h1>
+      <p>
+        Um espaço feito só pra você lembrar todos os dias da sua força, do quanto você merece
+        as coisas mais lindas da vida e de nunca desistir dos seus sonhos.
+      </p>
+    </header>
+
+    <main>
+      <section class="secao" aria-labelledby="titulo-galeria">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-galeria">Clique em cada foto da Zoiuda 📸</h2>
+          <p>Cada foto abre uma mensagem especial escrita pra você.</p>
+        </div>
+
+        <div class="grade-polaroids">
+          <article class="polaroid" tabindex="0" role="button" onclick="abrirModalFoto(0)">
+            <div class="moldura-img">
+              <img src="img/zoiuda2.jpeg" alt="Foto 1 da Zoiuda" />
+              <span class="selo-clique">Ler mensagem 💌</span>
+            </div>
+            <h3>Zoiuda • Seu olhar ilumina tudo ✨</h3>
+            <p class="sub-polaroid">Clique para abrir a carta dessa foto</p>
+          </article>
+
+          <article class="polaroid" tabindex="0" role="button" onclick="abrirModalFoto(1)">
+            <div class="moldura-img">
+              <img src="img/zoiuda1.jpeg" alt="Foto 2 da Zoiuda" />
+              <span class="selo-clique">Ler mensagem 💪</span>
+            </div>
+            <h3>Zoiuda • Mulher forte e incrível 💖</h3>
+            <p class="sub-polaroid">Clique para abrir a carta dessa foto</p>
+          </article>
+
+          <article class="polaroid" tabindex="0" role="button" onclick="abrirModalFoto(2)">
+            <div class="moldura-img">
+              <img src="img/zoiuda3.jpeg" alt="Foto 3 da Zoiuda" />
+              <span class="selo-clique">Ler mensagem 🌟</span>
+            </div>
+            <h3>Zoiuda • Nunca desista dos seus sonhos 🌟</h3>
+            <p class="sub-polaroid">Clique para abrir a carta dessa foto</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao" aria-labelledby="titulo-pilares">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-pilares">Por que você é tão especial ✨</h2>
+          <p>Três verdades que você nunca pode esquecer sobre quem você é.</p>
+        </div>
+
+        <div class="grade-pilares">
+          <div class="card-pilar">
+            <span class="emoji-pilar">🦁</span>
+            <h3>Força que inspira</h3>
+            <p>
+              Você enfrenta os desafios de cabeça erguida e tem uma garra admirável. Mesmo nos dias
+              mais puxados, a sua coragem faz toda a diferença.
+            </p>
+          </div>
+
+          <div class="card-pilar">
+            <span class="emoji-pilar">🌸</span>
+            <h3>Merecedora do melhor</h3>
+            <p>
+              Você tem um coração gigante e merece colher todas as coisas boas, leves e bonitas
+              que o mundo tem pra oferecer.
+            </p>
+          </div>
+
+          <div class="card-pilar">
+            <span class="emoji-pilar">🚀</span>
+            <h3>Foco nos seus sonhos</h3>
+            <p>
+              Nenhum sonho seu é grande demais. Vai no seu tempo, um passo de cada vez, mas nunca
+              desista do que faz o seu olho brilhar.
+            </p>
+          </div>
+        </div>
+      </section>
+      
+      <section class="secao" aria-labelledby="titulo-pote">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-pote">Pote de incentivo para a Zoiuda 💌</h2>
+          <p>Escolha um tema ou sorteie um bilhetinho sempre que precisar de um empurrãozinho.</p>
+        </div>
+
+        <div class="filtros-pote">
+          <button class="filtro-btn ativo" data-categoria="todos" type="button" onclick="selecionarCategoria('todos', this)">Todos ✨</button>
+          <button class="filtro-btn" data-categoria="forca" type="button" onclick="selecionarCategoria('forca', this)">Força 💪</button>
+          <button class="filtro-btn" data-categoria="sonhos" type="button" onclick="selecionarCategoria('sonhos', this)">Sonhos 🌟</button>
+          <button class="filtro-btn" data-categoria="carinho" type="button" onclick="selecionarCategoria('carinho', this)">Carinho 💖</button>
+        </div>
+
+        <div class="caixa-pote">
+          <span id="tag-categoria" class="tag-bilhete">Bilhetinho especial</span>
+          <p id="texto-bilhete">Clique no botão abaixo para tirar um recado do pote, Zoiuda!</p>
+          <button id="btn-bilhete" class="btn-principal" type="button" onclick="sortearBilhete()">Tirar bilhetinho 💌</button>
+        </div>
+      </section>
+
+      <section class="secao" aria-labelledby="titulo-sonhos">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-sonhos">Mural dos Sonhos da Zoiuda 🌟</h2>
+          <p>Adicione seus objetivos aqui ou clique neles para marcar como conquistados!</p>
+        </div>
+
+        <div class="caixa-sonhos">
+          <form id="form-sonho" class="form-sonho" onsubmit="adicionarSonho(event)">
+            <input
+              type="text"
+              id="input-sonho"
+              placeholder="Escreva um sonho ou meta sua aqui, Zoiuda..."
+              maxlength="90"
+              required
+            />
+            <button type="submit" class="btn-principal">Guardar sonho ✨</button>
+          </form>
+
+          <ul id="lista-sonhos" class="lista-sonhos"></ul>
+        </div>
+      </section>
+
+      <section class="secao" aria-labelledby="titulo-carta">
+        <div class="carta-aberta">
+          <h2 id="titulo-carta">Uma carta pra você, Zoiuda 💖</h2>
+          <p>
+            Zoiuda, eu fiz esse site pra você ter um lugar onde possa voltar sempre que quiser
+            lembrar do quanto é especial. Às vezes a correria do dia a dia tenta fazer a gente
+            duvidar, mas eu vejo de perto a mulher forte, dedicada e incrível que você é.
+          </p>
+          <p>
+            Você merece paz, alegrias sinceras, conquistas gigantes e tudo de mais bonito nessa vida.
+            Nunca desista dos seus sonhos — mesmo quando parecer difícil, respira fundo, ergue a
+            cabeça e segue em frente, porque você tem tudo pra chegar onde quiser.
+          </p>
+          <p class="assinatura">Com todo carinho, pra minha Zoiuda ✨❤️</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>Feito especialmente para a Zoiuda • Nunca deixe de brilhar ✨</p>
+    </footer>
+  </div>
+
+  <div id="modal-foto" class="modal-overlay" onclick="fecharPorFora(event)">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button id="btn-fechar-modal" class="btn-fechar" type="button" aria-label="Fechar janela" onclick="fecharModalFoto()">✕</button>
+
+      <div class="modal-grid">
+        <div class="modal-imagem-box">
+          <img id="modal-img" src="" alt="Foto ampliada da Zoiuda" />
+        </div>
+
+        <div class="modal-texto-box">
+          <span id="modal-badge" class="badge">Memória especial</span>
+          <h2 id="modal-titulo">Título da foto</h2>
+          <p id="modal-mensagem" class="modal-mensagem"></p>
+
+          <div class="modal-acoes">
+            <button class="btn-principal" type="button" onclick="soltarChuvaCarinho(22)">Mandar amor 💖</button>
+          </div>
+
+          <div class="modal-navegacao">
+            <button class="btn-secundario" type="button" onclick="abrirModalFoto(fotoAtual - 1)">← Foto anterior</button>
+            <button class="btn-secundario" type="button" onclick="abrirModalFoto(fotoAtual + 1)">Próxima foto →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function abrirSurpresa() {
+      const tela = document.getElementById("tela-entrada");
+      const conteudo = document.getElementById("conteudo-principal");
+      if (tela) tela.style.display = "none";
+      if (conteudo) {
+        conteudo.classList.add("visivel");
+        conteudo.style.opacity = "1";
+      }
+      soltarChuvaCarinho(24);
+    }
+
+    const memoriasZoiuda = [
+      {
+        src: "img/zoiuda2.jpeg",
+        badge: "Foto 1 • Olhar único ✨",
+        titulo: "Zoiuda, seu olhar ilumina tudo ao redor",
+        mensagem:
+          "Essa foto mostra exatamente o que faz você ser tão especial: esse olhar marcante, leve e cheio de verdade. Você tem uma presença que transforma qualquer ambiente e faz tudo ficar mais bonito. Nunca duvide do brilho que você carrega."
+      },
+      {
+        src: "img/zoiuda1.jpeg",
+        badge: "Foto 2 • Força e essência 💪💖",
+        titulo: "Uma mulher forte, autêntica e admirável",
+        mensagem:
+          "Zoiuda, você é daquelas mulheres que inspiram só de existir. Forte, decidida e com um coração enorme, você merece colher todas as coisas boas que planta. Tenha muito orgulho de quem você é e de tudo o que já superou até aqui."
+      },
+      {
+        src: "img/zoiuda3.jpeg",
+        badge: "Foto 3 • Seus sonhos 🌟",
+        titulo: "Nunca desista dos seus sonhos, Zoiuda",
+        mensagem:
+          "Olha bem pra mulher incrível nessa foto: ela tem capacidade pra conquistar tudo o que colocar na cabeça. Vai no seu ritmo, um passo de cada vez, mas nunca desista dos seus sonhos. Eu acredito muito em você e no futuro lindo que te espera."
+      }
+    ];
+
+    const bilhetesZoiuda = [
+      {
+        categoria: "sonhos",
+        rotulo: "Sonhos 🌟",
+        texto: "Zoiuda, nunca desista dos seus sonhos — tudo o que você constrói com dedicação vai valer muito a pena."
+      },
+      {
+        categoria: "forca",
+        rotulo: "Força 💪",
+        texto: "Você é uma mulher forte, incrível e merece todas as coisas mais lindas que a vida tem pra te dar."
+      },
+      {
+        categoria: "carinho",
+        rotulo: "Carinho 💖",
+        texto: "Zoiuda, o seu jeito autêntico faz toda a diferença. Continue brilhando exatamente do seu jeito."
+      },
+      {
+        categoria: "forca",
+        rotulo: "Força 💪",
+        texto: "Mesmo quando o dia parecer corrido ou cansativo, lembre-se da sua força e do quanto você já superou."
+      },
+      {
+        categoria: "sonhos",
+        rotulo: "Sonhos 🌟",
+        texto: "Seus sonhos não são grandes demais: vai um passo de cada vez e não solta aquilo que faz o seu coração acelerar."
+      },
+      {
+        categoria: "carinho",
+        rotulo: "Carinho 💖",
+        texto: "Zoiuda, você é especial demais. Que nunca te faltem motivos pra sorrir e acreditar no que você é capaz."
+      }
+    ];
+
+    let fotoAtual = 0;
+
+    function abrirModalFoto(indice) {
+      fotoAtual = (indice + memoriasZoiuda.length) % memoriasZoiuda.length;
+      const item = memoriasZoiuda[fotoAtual];
+      document.getElementById("modal-img").src = item.src;
+      document.getElementById("modal-badge").textContent = item.badge;
+      document.getElementById("modal-titulo").textContent = item.titulo;
+      document.getElementById("modal-mensagem").textContent = item.mensagem;
+      document.getElementById("modal-foto").classList.add("aberto");
+    }
+
+    function fecharModalFoto() {
+      document.getElementById("modal-foto").classList.remove("aberto");
+    }
+
+    function fecharPorFora(event) {
+      if (event.target.id === "modal-foto") {
+        fecharModalFoto();
+      }
+    }
+
+    let categoriaAtiva = "todos";
+    let ultimoBilhete = "";
+
+    function selecionarCategoria(cat, botaoClicado) {
+      categoriaAtiva = cat;
+      document.querySelectorAll(".filtro-btn").forEach((b) => b.classList.remove("ativo"));
+      if (botaoClicado) botaoClicado.classList.add("ativo");
+    }
+
+    function sortearBilhete() {
+      const lista = categoriaAtiva === "todos"
+        ? bilhetesZoiuda
+        : bilhetesZoiuda.filter((b) => b.categoria === categoriaAtiva);
+
+      let escolhido = lista[Math.floor(Math.random() * lista.length)];
+      if (lista.length > 1 && escolhido.texto === ultimoBilhete) {
+        escolhido = lista[(lista.indexOf(escolhido) + 1) % lista.length];
+      }
+      ultimoBilhete = escolhido.texto;
+      document.getElementById("tag-categoria").textContent = escolhido.rotulo;
+      document.getElementById("texto-bilhete").textContent = escolhido.texto;
+    }
+
+    const sonhosPadrao = [
+      { texto: "Conquistar cada objetivo profissional com orgulho", feito: false },
+      { texto: "Realizar aquela viagem especial dos sonhos", feito: false },
+      { texto: "Ter sempre paz, saúde e motivos pra sorrir", feito: true }
+    ];
+
+    let sonhos = JSON.parse(localStorage.getItem("sonhos_zoiuda")) || sonhosPadrao;
+
+    function renderizarSonhos() {
+      const ul = document.getElementById("lista-sonhos");
+      if (!ul) return;
+      ul.innerHTML = "";
+
+      sonhos.forEach((sonho, idx) => {
+        const li = document.createElement("li");
+        li.className = "item-sonho" + (sonho.feito ? " concluido" : "");
+        li.innerHTML =
+          "<span>" + (sonho.feito ? "✅ " : "🌟 ") + sonho.texto + "</span>" +
+          "<small>" + (sonho.feito ? "Conquistado!" : "Em andamento") + "</small>";
+
+        li.onclick = function () {
+          sonhos[idx].feito = !sonhos[idx].feito;
+          localStorage.setItem("sonhos_zoiuda", JSON.stringify(sonhos));
+          renderizarSonhos();
+          if (sonhos[idx].feito) soltarChuvaCarinho(14);
+        };
+
+        ul.appendChild(li);
+      });
+    }
+
+    function adicionarSonho(event) {
+      event.preventDefault();
+      const input = document.getElementById("input-sonho");
+      const texto = input.value.trim();
+      if (!texto) return;
+
+      sonhos.unshift({ texto: texto, feito: false });
+      localStorage.setItem("sonhos_zoiuda", JSON.stringify(sonhos));
+      input.value = "";
+      renderizarSonhos();
+    }
+
+    function soltarChuvaCarinho(quantidade) {
+      const simbolos = ["💖", "✨", "🌟", "🌸", "❤️"];
+      const total = quantidade || 20;
+
+      for (let i = 0; i < total; i++) {
+        const icone = document.createElement("span");
+        icone.textContent = simbolos[i % simbolos.length];
+        icone.style.position = "fixed";
+        icone.style.left = Math.random() * 100 + "vw";
+        icone.style.top = "-30px";
+        icone.style.fontSize = 18 + Math.random() * 16 + "px";
+        icone.style.pointerEvents = "none";
+        icone.style.zIndex = "2000";
+        icone.style.transition = "transform 2s ease-out, opacity 2s ease-out";
+        document.body.appendChild(icone);
+
+        requestAnimationFrame(() => {
+          icone.style.transform =
+            "translateY(" + (window.innerHeight + 80) + "px) rotate(" + (Math.random() * 260 - 130) + "deg)";
+          icone.style.opacity = "0";
+        });
+
+        setTimeout(() => icone.remove(), 2100);
+      }
+    }
+
+    let audioCtx = null;
+    let tocando = false;
+    let intervaloMusica = null;
+
+    function alternarMusica() {
+      const btn = document.getElementById("btn-musica");
+      if (tocando) {
+        clearInterval(intervaloMusica);
+        tocando = false;
+        if (btn) btn.textContent = "🎵 Melodia suave";
+        return;
+      }
+
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      audioCtx = audioCtx || new AudioContextClass();
+      const notas = [261.63, 329.63, 392.0, 493.88, 523.25, 392.0, 329.63];
+      let passo = 0;
+
+      function tocarNota() {
+        const osc = audioCtx.createOscillator();
+        const ganho = audioCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = notas[passo % notas.length];
+        ganho.gain.setValueAtTime(0.04, audioCtx.currentTime);
+        ganho.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.9);
+        osc.connect(ganho);
+        ganho.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.95);
+        passo++;
+      }
+
+      tocarNota();
+      intervaloMusica = setInterval(tocarNota, 700);
+      tocando = true;
+      if (btn) btn.textContent = "⏸️ Pausar melodia";
+    }
+
+    document.addEventListener("keydown", function (e) {
+      const modal = document.getElementById("modal-foto");
+      if (!modal || !modal.classList.contains("aberto")) return;
+      if (e.key === "Escape") fecharModalFoto();
+      if (e.key === "ArrowLeft") abrirModalFoto(fotoAtual - 1);
+      if (e.key === "ArrowRight") abrirModalFoto(fotoAtual + 1);
+    });
+
+    renderizarSonhos();
+  </script>
+</body>
+</html>
